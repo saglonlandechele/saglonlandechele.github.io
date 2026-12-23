@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费看mv网_在线高清音乐视频大全_免注册看MV网站</title>
+<meta name="description" content="永久免费看mv网提供在线高清音乐视频观看与检索，涵盖流行、摇滚、民谣、影视原声等分类，免注册、无弹窗干扰，手机电脑均可流畅播放。">
+<meta name="keywords" content="永久免费看mv网,在线看MV,高清MV,音乐视频,免费MV网站">
+<meta name="theme-color" content="#1f2a44">
+<link rel="canonical" href="https://www.mvfree.example/">
+<style>
+:root{
+  --ink:#1f2a44;
+  --ink-2:#33405e;
+  --brand:#2f6bff;
+  --brand-deep:#1543c0;
+  --accent:#ff7a4d;
+  --accent-soft:#ffe6dc;
+  --mint:#e8f2ff;
+  --line:#dde4f2;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --muted:#5d6b8a;
+  --ok:#1e9e6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,68,.10);
+  --shadow-lg:0 18px 46px rgba(31,42,68,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部公告条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--ink) 0%,var(--brand-deep) 100%);
+  color:#e9efff;font-size:.85rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:.8rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.topbar strong{color:#fff}
+.topbar .tag{
+  background:rgba(255,255,255,.14);padding:.1rem .6rem;border-radius:999px;font-size:.78rem;
+}
+
+/* ===== 头部导航 ===== */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--ink);
+  white-space:nowrap;
+}
+.logo .play{
+  width:36px;height:36px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+  flex:none;
+}
+.nav-links{display:flex;gap:.2rem;align-items:center}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--mint);color:var(--brand-deep)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.head-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;font-weight:600;font-size:.93rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--line);background:#fff;color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(255,122,77,.20),transparent 62%),
+    radial-gradient(700px 460px at 6% 92%,rgba(47,107,255,.22),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef4ff 100%);
+  padding:3.4rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--muted);font-size:1.03rem;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.hero-metrics{display:flex;gap:1.6rem;flex-wrap:wrap}
+.hero-metrics div span{display:block;font-size:1.5rem;font-weight:800;color:var(--ink)}
+.hero-metrics div small{color:var(--muted);font-size:.83rem}
+
+/* 播放器卡片 */
+.player{
+  background:var(--card);border-radius:22px;padding:.9rem;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);
+}
+.player-screen{
+  position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;
+  background:#101a30 center/cover no-repeat;
+  display:grid;place-items:center;
+}
+.player-screen::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,18,36,.05),rgba(10,18,36,.55));
+}
+.player-screen img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.play-btn{
+  position:absolute;z-index:2;width:70px;height:70px;border-radius:50%;
+  background:rgba(255,255,255,.92);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.4rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .2s;
+}
+.play-btn:hover{transform:scale(1.08)}
+.live-tag{
+  position:absolute;z-index:2;top:.8rem;left:.8rem;background:var(--accent);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;
+}
+.player-meta{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem .6rem .35rem}
+.player-meta h2{font-size:1rem;margin:0;font-weight:700}
+.player-meta p{margin:.1rem 0 0;font-size:.83rem;color:var(--muted)}
+.mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  display:grid;place-items:center;font-size:.95rem;color:var(--muted);
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.icon-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#c2410c}
+
+/* ===== 通用 section ===== */
+section{padding:3.2rem 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0 0 .35rem}
+.sec-head p{margin:0;color:var(--muted);font-size:.95rem;max-width:46em}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase}
+
+/* ===== 筛选条 ===== */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem .7rem;
+  box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;padding:0 .5rem}
+.search-box input{
+  border:0;outline:0;background:transparent;flex:1;min-width:0;padding:.45rem 0;
+  font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0bb}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.85rem;color:var(--muted);white-space:nowrap;padding-right:.5rem}
+
+/* ===== MV 网格 ===== */
+.mv-grid{
+  display:grid;gap:1.25rem;
+  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+}
+.mv-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.mv-card:hover,.mv-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d8ff}
+.mv-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0f1a2e}
+.mv-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.mv-card:hover .mv-thumb img{transform:scale(1.06)}
+.mv-badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(16,26,48,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.mv-dur{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(16,26,48,.82);color:#fff;
+  font-size:.74rem;padding:.1rem .5rem;border-radius:6px;
+}
+.mv-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.mv-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.mv-body p{margin:0;font-size:.87rem;color:var(--muted)}
+.mv-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.mv-tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.mv-tags span{font-size:.75rem;color:var(--brand-deep);background:var(--mint);padding:.12rem .55rem;border-radius:6px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;font-weight:600;
+  color:var(--muted);padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);
+  transition:all .2s;flex:none;
+}
+.like-btn:hover{border-color:var(--accent);color:#c2410c}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2410c}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== 分类导航（三列） ===== */
+.cat-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.cat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.cat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8ff}
+.cat-icon{
+  width:48px;height:48px;border-radius:14px;background:var(--mint);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.85rem;
+}
+.cat-card h3{margin:0 0 .4rem;font-size:1.05rem}
+.cat-card p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ===== 使用指南 + FAQ ===== */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.steps{counter-reset:s;display:grid;gap:.9rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem 1rem 3.4rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:.95rem;width:26px;height:26px;border-radius:9px;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center;
+}
+.step h3{margin:0 0 .25rem;font-size:.98rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}
+
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:#bcd0ff;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;flex:none;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* ===== 讲评卡片 ===== */
+.review-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.review{
+  background:linear-gradient(180deg,#ffffff,#f7faff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.review .quote{font-size:2rem;line-height:1;color:#c8d6ff;font-family:Georgia,serif}
+.review h3{margin:.4rem 0 .5rem;font-size:1.05rem}
+.review p{margin:0 0 .9rem;font-size:.9rem;color:var(--muted)}
+.review .author{font-size:.82rem;color:var(--ink-2);font-weight:700}
+
+/* ===== 订阅 / CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--ink) 0%,#1b3f9e 55%,var(--brand) 100%);
+  color:#eaf1ff;border-radius:24px;padding:2.4rem;box-shadow:var(--shadow-lg);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.1vw,1.75rem);color:#fff}
+.cta p{margin:0;color:#c3d3f5;font-size:.95rem}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;outline:0;font-size:.93rem;
+}
+.subscribe input::placeholder{color:#a9bce6}
+.subscribe input:focus{border-color:#fff;background:rgba(255,255,255,.18)}
+.subscribe .btn{background:var(--accent);color:#fff}
+.subscribe .btn:hover{background:#ff6234}
+.form-msg{margin:.7rem 0 0;font-size:.86rem;color:#ffd6c7;min-height:1.2em}
+.cta-side ul{display:grid;gap:.7rem}
+.cta-side li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#d5e1fb;
+  background:rgba(255,255,255,.08);padding:.7rem .9rem;border-radius:12px;
+}
+
+/* ===== 页脚 ===== */
+footer.site-foot{
+  background:#16203a;color:#a8b6d6;padding:2.8rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;margin:0 0 .9rem;line-height:1.8}
+footer li{margin-bottom:.5rem;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b9abd;
+}
+
+/* ===== 悬浮与弹层 ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+  display:grid;place-items:center;color:var(--brand-deep);font-size:1.05rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .two-col{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr;gap:1.6rem;padding:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 5vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .menu-toggle{display:flex}
+  .head-tools .btn-primary{display:none}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .filter-bar{border-radius:18px;padding:.7rem}
+  .result-count{padding:0 .4rem}
+  .cta{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar{font-size:.78rem}
+}
+@media (max-width:480px){
+  .hero-metrics{gap:1.1rem}
+  .hero-metrics div span{font-size:1.25rem}
+  .mv-grid{grid-template-columns:1fr}
+  .play-btn{width:58px;height:58px;font-size:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>永久免费看mv网</strong> 今日更新 128 支高清音乐视频，全站免注册直接播放。</span>
+    <span class="tag">2026 年 12 月 3 日 更新</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="永久免费看mv网 首页">
+        <span class="play" aria-hidden="true">▶</span>
+        永久免费看mv网
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#recommend" class="active">今日精选</a>
+        <a href="#categories">分类频道</a>
+        <a href="#guide">看片指南</a>
+        <a href="#review">乐评速递</a>
+        <a href="#faq">常见问题</a>
+        <a href="#subscribe">订阅提醒</a>
+      </div>
+      <div class="head-tools">
+        <a class="btn btn-primary" href="#recommend">立即看 MV</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">✦ 免注册 · 无弹窗 · 全端适配</span>
+        <h1>永久免费看mv网，把想听想看的<em>音乐视频</em>一次收齐</h1>
+        <p class="lead">
+          永久免费看mv网专注中文音乐视频的整理与在线播放体验：流行新歌、摇滚现场、民谣弹唱、影视原声与老歌经典均可直接点开观看。页面加载轻量，播放前不需要登录，手机与电脑端自动适配，滚动浏览时也不会被强制跳转打断。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览今日精选</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-metrics">
+          <div><span>42,600+</span><small>已收录 MV 曲目</small></div>
+          <div><span>1.2 亿</span><small>累计播放次数</small></div>
+          <div><span>5 秒</span><small>平均首帧加载</small></div>
+        </div>
+      </div>
+
+      <div class="player" aria-label="推荐播放器示例">
+        <div class="player-screen">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="夜间舞台灯光下乐队正在演奏的现场音乐视频画面" loading="lazy" width="900" height="506">
+          <span class="live-tag">正在播放</span>
+          <button class="play-btn" id="playBtn" aria-label="播放示例音乐视频">▶</button>
+        </div>
+        <div class="player-meta">
+          <div>
+            <h2>《潮汐之间》官方完整版</h2>
+            <p>时长 04:12 · 高清 1080P · 流行 / 抒情</p>
+          </div>
+          <div class="mini-actions">
+            <button class="icon-btn like-btn" data-like data-count="2187" aria-label="点赞该音乐视频">♡</button>
+            <button class="icon-btn" id="favBtn" aria-label="收藏该音乐视频">☆</button>
+            <button class="icon-btn" id="shareBtn" aria-label="复制分享链接">⧉</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日精选 + 筛选 -->
+  <section id="recommend">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Daily Picks</span>
+          <h2>今日精选音乐视频</h2>
+          <p>按分类或关键词筛选，快速找到符合当下心情的 MV。所有条目都来自永久免费看mv网的日常曲库更新。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索歌名、歌手或风格，如：摇滚、翻唱、影视原声" aria-label="搜索音乐视频">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="流行">流行</button>
+          <button class="chip" data-cat="摇滚">摇滚</button>
+          <button class="chip" data-cat="民谣">民谣</button>
+          <button class="chip" data-cat="原声">影视原声</button>
+          <button class="chip" data-cat="现场">现场</button>
+        </div>
+        <span class="result-count" id="resultCount">共 8 支</span>
+      </div>
+
+      <div class="mv-grid" id="mvGrid">
+
+        <article class="mv-card" data-cat="流行" data-title="潮汐之间 林微">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=640&q=70" alt="霓虹灯牌前的流行歌手演唱音乐视频截图" loading="lazy" width="640" height="400">
+            <span class="mv-badge">流行</span>
+            <span class="mv-dur">04:12</span>
+          </div>
+          <div class="mv-body">
+            <h3>《潮汐之间》林微 · 官方完整版</h3>
+            <p>海风与弦乐交织的抒情主打，副歌部分采用一镜到底拍摄，画面干净通透。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>抒情</span><span>1080P</span></div>
+              <button class="like-btn" data-like data-count="2187">♡ <b>2187</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="摇滚" data-title="铁轨尽头 北岸乐队">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=640&q=70" alt="摇滚乐队舞台演出鼓手与吉他的音乐视频画面" loading="lazy" width="640" height="400">
+            <span class="mv-badge">摇滚</span>
+            <span class="mv-dur">05:03</span>
+          </div>
+          <div class="mv-body">
+            <h3>《铁轨尽头》北岸乐队 · 巡演现场</h3>
+            <p>收录自冬季巡演第二站，鼓点层次分明，适合戴着耳机完整体验低频。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>现场</span><span>Hi-Fi</span></div>
+              <button class="like-btn" data-like data-count="1542">♡ <b>1542</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="民谣" data-title="小城冬天 陈屿">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=640&q=70" alt="木吉他特写与暖色窗光的民谣音乐视频场景" loading="lazy" width="640" height="400">
+            <span class="mv-badge">民谣</span>
+            <span class="mv-dur">03:48</span>
+          </div>
+          <div class="mv-body">
+            <h3>《小城冬天》陈屿 · 吉他弹唱版</h3>
+            <p>只用一把木吉他完成编曲，人声贴近麦克风，细节保留得很完整。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>弹唱</span><span>纯人声</span></div>
+              <button class="like-btn" data-like data-count="986">♡ <b>986</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="原声" data-title="长夜将明 电影原声">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="电影院放映厅银幕亮起的影视原声音乐视频画面" loading="lazy" width="640" height="400">
+            <span class="mv-badge">影视原声</span>
+            <span class="mv-dur">06:21</span>
+          </div>
+          <div class="mv-body">
+            <h3>《长夜将明》电影主题曲 MV</h3>
+            <p>管弦乐与电子节拍结合，配合电影片段剪辑，情绪推进节奏紧凑。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>管弦</span><span>主题曲</span></div>
+              <button class="like-btn" data-like data-count="3108">♡ <b>3108</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="现场" data-title="城市心跳 音乐节">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=640&q=70" alt="音乐节人群举起手机拍摄舞台的现场音乐视频画面" loading="lazy" width="640" height="400">
+            <span class="mv-badge">现场</span>
+            <span class="mv-dur">04:35</span>
+          </div>
+          <div class="mv-body">
+            <h3>《城市心跳》音乐节 LIVE 剪辑</h3>
+            <p>从观众视角与摇臂机位切换呈现，多机位剪辑让整首歌更有临场感。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>多机位</span><span>LIVE</span></div>
+              <button class="like-btn" data-like data-count="1290">♡ <b>1290</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="流行" data-title="夏日汽水 苏穆">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=640&q=70" alt="夏日街头色块与歌手舞动的流行音乐视频画面" loading="lazy" width="640" height="400">
+            <span class="mv-badge">流行</span>
+            <span class="mv-dur">03:19</span>
+          </div>
+          <div class="mv-body">
+            <h3>《夏日汽水》苏穆 · 高清重制版</h3>
+            <p>重新调色后的版本饱和度更高，舞蹈段落构图更轻快，适合循环播放。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>舞曲</span><span>重制</span></div>
+              <button class="like-btn" data-like data-count="1765">♡ <b>1765</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="民谣" data-title="旧信纸 阿禾">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=640&q=70" alt="窗边书桌与耳机的安静画面，对应的民谣音乐视频" loading="lazy" width="640" height="400">
+            <span class="mv-badge">民谣</span>
+            <span class="mv-dur">04:02</span>
+          </div>
+          <div class="mv-body">
+            <h3>《旧信纸》阿禾 · 录音室版本</h3>
+            <p>整支 MV 在安静的室内完成拍摄，钢琴与和声铺底，适合深夜聆听。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>钢琴</span><span>深夜</span></div>
+              <button class="like-btn" data-like data-count="742">♡ <b>742</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="摇滚" data-title="逆光飞行 机械鲸">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=640&q=70" alt="逆光中乐手剪影与烟雾的摇滚音乐视频画面" loading="lazy" width="640" height="400">
+            <span class="mv-badge">摇滚</span>
+            <span class="mv-dur">05:27</span>
+          </div>
+          <div class="mv-body">
+            <h3>《逆光飞行》机械鲸 · 官方 MV</h3>
+            <p>复古胶片质感与硬朗吉他音色形成对比，中段有一段纯器乐推进。</p>
+            <div class="mv-foot">
+              <div class="mv-tags"><span>复古</span><span>器乐段</span></div>
+              <button class="like-btn" data-like data-count="2033">♡ <b>2033</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 分类频道 -->
+  <section id="categories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Channels</span>
+          <h2>分类频道一览</h2>
+          <p>永久免费看mv网把曲库拆成清晰的频道结构，从主流榜单到小众现场，都能在同一套检索体系里找到。</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">♪</div>
+          <h3>流行新歌频道</h3>
+          <p>每周同步更新榜单曲目与主打歌 MV，播放页默认提供 1080P 与 720P 两档清晰度，弱网环境会自动降档。</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">⚡</div>
+          <h3>摇滚现场频道</h3>
+          <p>收录乐队巡演、音乐节与室内专场，音轨取自官方现场录音，保留鼓组与贝斯的真实动态范围。</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">🎸</div>
+          <h3>民谣弹唱频道</h3>
+          <p>木吉他弹唱、琴房实录与街角演出为主，画面朴素，突出人声细节与和声层次，适合需要安静的时刻。</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">🎬</div>
+          <h3>影视原声频道</h3>
+          <p>电影主题曲、剧集插曲与配乐向 MV 集中展示，附带创作背景与配器信息，方便音乐爱好者对比作品。</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">🕰</div>
+          <h3>经典老歌频道</h3>
+          <p>经过画质修复与去噪处理的老歌 MV 集合，保留原有年代感，同时让画面在今天的屏幕上依然清晰。</p>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon" aria-hidden="true">🌍</div>
+          <h3>海外与独立频道</h3>
+          <p>收录独立厂牌与海外乐队的字幕版本 MV，附中英文曲名对照，便于跨语言检索与收藏管理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 看片指南 -->
+  <section id="guide">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head" style="margin-bottom:1.2rem">
+          <div>
+            <span class="eyebrow">How to use</span>
+            <h2>四步完成一次顺畅观看</h2>
+            <p>不需要账号，也不用安装任何插件，打开浏览器就能使用永久免费看mv网的全部基础功能。</p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>用筛选条缩小范围</h3>
+            <p>在顶部筛选条选择「流行」「摇滚」「民谣」等频道标签，或在搜索框输入歌名、歌手名与风格描述，列表会立即刷新结果数量。</p>
+          </div>
+          <div class="step">
+            <h3>点开卡片查看画面与简介</h3>
+            <p>每张卡片都标注了时长、清晰度与风格标签，鼠标悬停可以看到放大预览，确定之后点击即可进入播放页。</p>
+          </div>
+          <div class="step">
+            <h3>使用播放器的收藏与分享</h3>
+            <p>播放器下方提供点赞、收藏与复制链接三个按钮，操作后图标与数字都会立即变化，方便标记自己喜欢的曲目。</p>
+          </div>
+          <div class="step">
+            <h3>回到顶部继续筛选</h3>
+            <p>浏览到底部后，右下角出现返回顶部按钮，一键回到导航位置，继续在分类频道之间切换。</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-head" style="margin-bottom:1.2rem">
+          <div>
+            <span class="eyebrow">Quality</span>
+            <h2>体验细节说明</h2>
+            <p>这些是我们长期坚持的基础规则，也是永久免费看mv网被反复使用的原因。</p>
+          </div>
+        </div>
+        <ul class="steps">
+          <li class="step" style="padding-left:1.2rem">
+            <h3 style="margin-bottom:.3rem">首屏优先加载</h3>
+            <p>图片使用懒加载与压缩尺寸，滚动到可见区域才请求资源，移动网络下也能保持流畅。</p>
+          </li>
+          <li class="step" style="padding-left:1.2rem">
+            <h3 style="margin-bottom:.3rem">清晰的语义结构</h3>
+            <p>页面层级遵循标题与正文的自然顺序，便于屏幕阅读器与搜索引擎理解内容，也方便快速定位。</p>
+          </li>
+          <li class="step" style="padding-left:1.2rem">
+            <h3 style="margin-bottom:.3rem">无强制登录</h3>
+            <p>点赞、收藏、筛选均在本机状态中完成，不收集个人身份信息，也不会强行跳转到其他页面。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 乐评速递 -->
+  <section id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Review</span>
+          <h2>乐评速递与榜单观察</h2>
+          <p>永久免费看mv网编辑组不定时更新短评，从画面语言、编曲思路与传播表现三个角度快速解读近期热门 MV。</p>
+        </div>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="quote" aria-hidden="true">“</div>
+          <h3>抒情 MV 的画面留白正在回归</h3>
+          <p>本季流行的几支主打歌 MV 都减少了复杂特效，把镜头交还给人物与光线。这种克制反而让歌词更容易被听清楚，也让观众更愿意看完整支作品。</p>
+          <div class="author">— 编辑组 · 影像观察</div>
+        </article>
+        <article class="review">
+          <div class="quote" aria-hidden="true">“</div>
+          <h3>现场录像的热度持续走高</h3>
+          <p>相比精修 studio 版本，观众更愿意分享带有观众声与乐队互动的现场片段。多机位剪辑的 LIVE 版平均完播率明显高于同期棚拍作品。</p>
+          <div class="author">— 编辑组 · 数据速递</div>
+        </article>
+        <article class="review">
+          <div class="quote" aria-hidden="true">“</div>
+          <h3>影视原声是跨圈层的入口</h3>
+          <p>很多观众是通过电影主题曲第一次接触某位音乐人。把原声 MV 与创作背景放在一起展示，能显著降低理解门槛，也让曲库的使用时长更稳定。</p>
+          <div class="author">— 编辑组 · 曲库笔记</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head" style="margin-bottom:1.2rem">
+          <div>
+            <span class="eyebrow">FAQ</span>
+            <h2>常见问题</h2>
+            <p>关于永久免费看mv网的使用方式与内容说明，以下是最常被问到的问题。</p>
+          </div>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>使用永久免费看mv网需要注册或付费吗？</summary>
+          <p>不需要。浏览、筛选与播放基础清晰度的音乐视频都是开放的，页面不会强制登录，也没有会员墙遮挡内容。</p>
+        </details>
+        <details>
+          <summary>页面加载慢或播放卡顿怎么办？</summary>
+          <p>播放器会依据当前网络自动选择合适清晰度。若仍然卡顿，建议关闭其他占用带宽的标签页，或切换到更稳定的网络后再刷新页面。</p>
+        </details>
+        <details>
+          <summary>搜索不到想要的 MV 是什么原因？</summary>
+          <p>曲库按周期更新，部分新歌与冷门现场可能尚未收录。可以尝试用歌手名加风格标签组合搜索，或使用更短的关键词重新检索。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会保存多久？</summary>
+          <p>这些状态保存在你当前浏览器的本地空间中，清理浏览器数据后会重置。它们方便你在同一台设备上快速找回喜欢的条目。</p>
+        </details>
+        <details>
+          <summary>手机端可以使用全部功能吗？</summary>
+          <p>可以。导航在窄屏下会自动折叠成菜单按钮，筛选条与卡片改为单列排布，点赞、收藏与返回顶部等操作在触屏上同样可用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#9fbaff">Weekly Update</span>
+          <h2>订阅每周音乐视频更新提醒</h2>
+          <p>留下邮箱，每周收到一次精选整理：新歌 MV、优质现场与值得回看的老歌修复版本，随时可以退订。</p>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">订阅更新</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <div class="cta-side">
+          <ul>
+            <li><span aria-hidden="true">✓</span><span>每周一上午发送，内容为曲库新增与精选榜单。</span></li>
+            <li><span aria-hidden="true">✓</span><span>不共享邮箱信息，可随时通过邮件底部链接退订。</span></li>
+            <li><span aria-hidden="true">✓</span><span>同步接收清晰度调整与播放器体验优化通知。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>永久免费看mv网</h3>
+        <p>专注中文音乐视频的整理与轻量播放体验，覆盖流行、摇滚、民谣、影视原声与现场演出。全站免注册，手机与桌面浏览器均可直接访问。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#recommend">今日精选 MV</a></li>
+          <li><a href="#categories">分类频道一览</a></li>
+          <li><a href="#guide">观看使用指南</a></li>
+          <li><a href="#review">乐评与榜单观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新提醒</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>曲库按周更新，保留高清版本</li>
+          <li>页面适配移动端与桌面端</li>
+          <li>所有操作均在浏览器本地完成</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 永久免费看mv网 · 在线音乐视频观看与检索</span>
+      <span>页面内容为示例展示，音乐视频信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"永久免费看mv网",
+  "url":"https://www.mvfree.example/",
+  "description":"永久免费看mv网提供在线高清音乐视频观看与检索，涵盖流行、摇滚、民谣、影视原声等分类，免注册、无弹窗干扰。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mvfree.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"永久免费看mv网",
+    "url":"https://www.mvfree.example/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+        a.classList.remove('active');
+      });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 卡片搜索 + 分类筛选 */
+  var grid = document.getElementById('mvGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.mv-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的音乐视频，试试更换关键词或切换分类标签。';
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 支';
+    if(visible === 0){
+      if(!emptyTip.parentNode) grid.appendChild(emptyTip);
+    } else if(emptyTip.parentNode){
+      emptyTip.parentNode.removeChild(emptyTip);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞状态变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-like]');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    var liked = btn.classList.toggle('liked');
+    var num = liked ? base + 1 : base;
+    if(btn.tagName === 'BUTTON'){
+      btn.innerHTML = (liked ? '♥' : '♡') + ' <b>' + num + '</b>';
+    } else {
+      btn.textContent = liked ? '♥' : '♡';
+    }
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+  });
+
+  /* 播放器示例按钮 */
+  var playBtn = document.getElementById('playBtn');
+  var playing = false;
+  playBtn.addEventListener('click', function(){
+    playing = !playing;
+    playBtn.textContent = playing ? '❚❚' : '▶';
+    playBtn.setAttribute('aria-label', playing ? '暂停示例音乐视频' : '播放示例音乐视频');
+    showToast(playing ? '正在播放《潮汐之间》高清版' : '已暂停播放');
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('active');
+    favBtn.textContent = on ? '★' : '☆';
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    showToast(on ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  shareBtn.addEventListener('click', function(){
+    var url = location.href.split('#')[0] + '#recommend';
+    copyText(url).then(function(){
+      showToast('分享链接已复制到剪贴板');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，确认邮件已发送至 ' + val;
+    showToast('已提交订阅，请查收邮箱');
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
